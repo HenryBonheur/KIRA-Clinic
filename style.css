@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+.header {
+  background: #161212;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  border-radius: 15px;
+}
+.home {
+  height: 90vh;
+  background: url("docpat.png") center/cover;
+  position: relative;
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.363), transparent);
+}
+
+.overlay {
+  position: absolute;
+  top: 20%;
+  left: 27%;
+  
+  text-align: center;
+  color: white;
+  
+  background: rgba(52, 48, 48, 0.688);
+  padding: 35px 30px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: calc(100% - 40px);
+  
+}
+
+.overlay h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.buttons {
+  display: inline-block;
+}
+
+.btn {
+  padding: 10px 15px;
+  margin: 5px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+}
+.btn:hover{
+    background: linear-gradient(black,red);
+    color: black;
+}
+
+
+.btn.outline {
+  background: red;
+  color: black;
+  border: 2px solid black;
+}
+.btn.outline:hover{
+    background: linear-gradient(black,rgb(96, 95, 95));
+    color: red;
+}
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  color: white;
+  z-index: 2;
+  background: #161212;
+  margin-top: 50px;
+}
+.footer-box a
+{
+text-decoration: none;
+color: white;
+}
+
+.copyright {
+  background: #161212;
+  color: white;
+text-align: center;
+  margin-left: 30px;
+  left: 50%;
+  
+
+  
+}
+
+.footer-box h3{
+  color: rgb(47, 117, 47);
+}
+
+
+
